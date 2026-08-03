@@ -1,0 +1,4 @@
+interface:
+  display_name: "杨一万视频剪辑分享版"
+  short_description: "提供可移植的口播精剪、字幕、音效、渲染与质检流程规范"
+  default_prompt: "使用 $yangyiwan-video-editing-share 开始视频剪辑，先读取项目的剪辑协作启动模板。"
